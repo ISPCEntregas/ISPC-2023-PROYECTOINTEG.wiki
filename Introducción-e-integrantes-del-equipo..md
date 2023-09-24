@@ -7,14 +7,14 @@ En nuestro caso decidimos crear una tienda online de venta de zapatillas, a la q
 
 Integrantes del equipo:
 
-* Emiliano Gillini: Mail emigillini@hotmail.com / Usuario de GitHub https://github.com/emigillini
+* Gillini Emiliano: Mail emigillini@hotmail.com / Usuario de GitHub https://github.com/emigillini
 
 * Maldonado Florencia Belén: Mail: flor_maldonado13@hotmail.com / Usuario de GitHub https://github.com/MaldonF
 
 * Merlo Ana Rocío. Mail: anitamerlo2001@gmail.com / Usuario de GitHub: https://github.com/anitamerlo
 
-* Milton José Luis Moreno. Mail: mm0358554@gmail.com / Usuario de GitHub: https://github.com/Mil1on
+* Moreno Milton José Luis . Mail: mm0358554@gmail.com / Usuario de GitHub: https://github.com/Mil1on
 
-* Agustín Nicolas Gallardo Rios. Mail: gustinnicolasgallardorios@gmail.com /Usuario de GitHub: https://github.com/Agustinnicolasgallardorios
+* Gallardo Rios Agustín Nicolas . Mail: gustinnicolasgallardorios@gmail.com /Usuario de GitHub: https://github.com/Agustinnicolasgallardorios
 
-* José Maldonado. Mail: josemaximo43@gmail.com / Usuario de GitHub: https://github.com/Josema43
+* Maldonado José . Mail: josemaximo43@gmail.com / Usuario de GitHub: https://github.com/Josema43
