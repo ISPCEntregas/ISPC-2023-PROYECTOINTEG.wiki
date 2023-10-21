@@ -22,8 +22,8 @@ La plannig tuvo como temas destacados:
 
 Las tareas se repartieron de la siguiente manera:
 
-* Gallardo Rios Agustín Nicolás: Creación del CRUD, modelado de casos de uso, documentación en formulario IEEE-830.
-* Gillini Emiliano: Back-end: Creación del CRUD y modelado de casos de uso, creación de base de datos, creación formularios de inicio de sesión y administrador.
+* Gallardo Rios Agustín Nicolás: Creación del CRUD, modelado de caso de uso, documentación en formulario IEEE-830.
+* Gillini Emiliano: Back-end: Creación del CRUD y modelado de caso de uso, creación de base de datos, creación formularios de inicio de sesión y administrador.
 * Maldonado Florencia Belén: Documentación del proyecto en GitHub, creación del tablero estilo Kanban de seguimiento (Proyecto en GitHub), creación y estilo de los formularios de Inicio de sesión y registro.
 * Moreno Milton José Luis: Verificación de la función responsive de las secciones, creación de base de datos.
 * Maldonado José: Creación y estilo a los formularios de administrador.
