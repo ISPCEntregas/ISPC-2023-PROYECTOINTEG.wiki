@@ -18,16 +18,16 @@ Se pudo usar mejor la herramienta GitHub y no hubo inconvenientes, lo cual nos f
 
 A mantener:
 
-Comunicación
-Colaboración entre los miembros
-Designación de roles, cada uno se sintió cómodo en la tarea asignada
-Conocer los puntos fuertes de cada uno
-Manejo de los tiempos
-Buena organización
+* Comunicación
+* Colaboración entre los miembros
+* Designación de roles, cada uno se sintió cómodo en la tarea asignada
+* Conocer los puntos fuertes de cada uno
+* Manejo de los tiempos
+* Buena organización
 
 A mejorar:
 
-Las tareas se dividieron por una cuestión de tiempo y de fortalezas de cada miembro, pero nos propusimos a futuro ir intercalando, para lograr mayor desempeño y práctica en todas las áreas
+* Las tareas se dividieron por una cuestión de tiempo y de fortalezas de cada miembro, pero nos propusimos a futuro ir intercalando, para lograr mayor desempeño y práctica en todas las áreas
 
 
 
